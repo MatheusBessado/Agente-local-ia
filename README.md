@@ -81,18 +81,33 @@ Para testar, use o arquivo `transcricao_exemplo.txt`, que já vem no repositóri
 
 ```
 Agente-local-ia/
-├── app.py                  # Aplicação Streamlit (interface e lógica)
-├── requirements.txt        # Dependências do projeto
+├── app.py                  # Interface Streamlit (só a parte visual)
+├── agente.py               # Lógica do agente: prompt, chamada ao modelo, leitura de arquivo
+├── tests/
+│   └── test_agente.py      # Testes automáticos (rodam sem o Ollama)
+├── requirements.txt        # Dependências do app
+├── requirements-dev.txt    # Dependências extras para desenvolvimento (pytest)
+├── pytest.ini              # Configuração dos testes
 ├── .streamlit/
 │   └── config.toml         # Tema visual (cores e fonte)
 ├── transcricao_exemplo.txt # Texto de exemplo para testes
 └── README.md
 ```
 
+## Testes
+
+Os testes verificam a lógica do agente usando um modelo falso, então não precisam do Ollama ligado:
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest
+```
+
 ## Personalização
 
-- **Modelo padrão:** altere `MODELO_PADRAO` no topo do `app.py`.
-- **Prompt:** o texto enviado ao modelo fica em `TEMPLATE_PROMPT`, também no `app.py`.
+- **Modelo padrão:** defina a variável de ambiente `AGENTE_MODELO` (ex.: `AGENTE_MODELO=qwen2.5:3b`) ou altere `MODELO_PADRAO` no `agente.py`.
+- **Endereço do Ollama:** se ele não estiver em `http://localhost:11434`, defina `OLLAMA_HOST`.
+- **Prompt:** o texto enviado ao modelo fica em `TEMPLATE_PROMPT`, no `agente.py`.
 - **Cores:** edite `.streamlit/config.toml`.
 
 ## Solução de problemas
