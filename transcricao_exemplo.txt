@@ -1,0 +1,29 @@
+Transcrição da reunião: Kickoff do Projeto Sentinela
+Data: 2026-11-27
+Participantes: Douglas, Mariana, Carlos, Ana
+
+[00:00] Douglas: Bom dia, pessoal. Vamos alinhar o escopo do Projeto Sentinela. A reunião de hoje precisa definir as entregas da primeira sprint.
+
+[00:45] Mariana: Concordo. Antes de qualquer coisa, precisamos garantir que o processamento continue offline, porque os dados são sensíveis.
+
+[01:20] Douglas: Perfeito, o foco principal é manter a privacidade dos dados offline. Então o Projeto Sentinela será prioritário nesta sprint.
+
+[02:10] Douglas: Eu fico responsável por entregar o script de integração até sexta-feira, dia 4 de dezembro.
+
+[03:05] Mariana: Eu vou validar o hardware do servidor na segunda-feira, dia 30 de novembro. Se o hardware não atender, aviso vocês no mesmo dia.
+
+[04:00] Carlos: Sobre a documentação, alguém precisa atualizar o README com o passo a passo de instalação do Ollama. Não ficou claro quem faz isso.
+
+[04:30] Douglas: Boa observação. Vamos deixar essa pendência para decidir depois.
+
+[05:10] Ana: Eu posso cuidar dos testes de integração, desde que o script do Douglas esteja pronto. Preciso de uma semana depois da entrega dele, então até sexta-feira, dia 11 de dezembro.
+
+[06:00] Carlos: Eu vou revisar o modelo llama3.2 e testar a qualidade dos resumos com três transcrições reais até quarta-feira, dia 2 de dezembro.
+
+[07:15] Douglas: Ótimo. Também precisamos de alguém para configurar o backup dos dados. Ninguém se ofereceu ainda.
+
+[07:40] Mariana: Esse backup é importante. Podemos conversar sobre isso na próxima reunião.
+
+[08:10] Douglas: Combinado. Resumindo: eu entrego o script de integração até 4 de dezembro, a Mariana valida o hardware na segunda, 30 de novembro, a Ana faz os testes de integração até 11 de dezembro, e o Carlos testa os resumos até 2 de dezembro. O README e o backup ficam pendentes.
+
+[08:50] Todos: De acordo. Fim da reunião.
